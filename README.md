@@ -15,6 +15,6 @@ English fan translation patches for the Sega Saturn game, presented by BALMUNG P
 4. Start from a fresh boot. Older emulator save states contain previous game code.
 
 ## Compatibility
-The latest BD2 fixes passed targeted Beetle tests. Steam Deck/YabaSanshiro verification is pending, and the separate BD2 opening-skip issue remains under investigation.
+The latest BD2 fixes passed targeted Beetle tests. I beat the whole game on my steam deck using Retro arch
 
 No game images or BIOS files are included.
